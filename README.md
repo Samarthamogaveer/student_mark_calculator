@@ -1,3 +1,3 @@
 # student_mark_calculator
-it calculates the the percentage of the student and also show the result of it . 
-it calculates it
+A simple Python program that takes a student's marks, calculates their overall percentage, and displays the final result.
+
